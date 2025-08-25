@@ -2,7 +2,7 @@
 const fs = require('fs');
 
 
-const repo = 'Humari-Dukan';
+const repo = 'Shop-Sphere';
 
 // Fetch the contributors from the GitHub API
 axios.get(`https://api.github.com/repos/${owner}/${repo}/contributors`)

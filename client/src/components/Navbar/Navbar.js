@@ -21,7 +21,7 @@ export default function Navbar({ handlesetsearch, handlesetcategoryvalue, handle
               fontFamily: "Lucida handwriting,Time New Roman"
             }}
           >
-            <h3 className="navbarHeading">Hamari Dukan</h3>
+            <h3 className="navbarHeading">ShopSphere</h3>
           </Link>
         </div>
 

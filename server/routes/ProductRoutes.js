@@ -4,7 +4,7 @@ const Product = require("../controller/ProductController");
 const router = express.Router();
 
 router.get("/",(req, res)=>{
-    res.status(200).send("Hamari-Dukan");
+    res.status(200).send("ShopSphere");
 })
 
 // create api

@@ -1,6 +1,6 @@
-# Apni Dukan server🚀👩‍💻
+# ShopSphere server🚀👩‍💻
 ### Author: Aayushi Rajput
-### This is a node JS server created for **`Hamari Dukan`.**
+### This is a node JS server created for **`ShopSphere`.**
 ## Table of Content.
 - [API's](#API's) 
 - [Installation](#installation)
